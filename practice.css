@@ -1,0 +1,36 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body {
+    background-color: white;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+
+}
+h1 {
+    color: blue;
+    text-align: center;
+}
+
+.container{
+    border-radius: 15px
+}
+
+
+.check {
+    color: green;
+}
+
+.completed {
+    text-decoration: line-through;
+    color:grey;
+
+}
+
+.remove-btn {
+    color: white;
+    background-color: red;
+}
